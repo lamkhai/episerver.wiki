@@ -1,13 +1,7 @@
-# Main contents:
-- [Fullstack & API](#1-fullstack--api)
-- [Data Platform](#2-data-platform)
-- [Content cloud](#3-content-cloud)
-- [Commerce cloud](#4-commerce-cloud)
-
-## 1. Fullstack & API
+# 1. Fullstack & API
 - Provide for developers.
 
-## 2. Data Platform
+# 2. Data Platform
 - Manage CDP activations for campaign
 
 - Features:
@@ -30,7 +24,7 @@
   - **API Channel**:
     - Trigger API
 
-## 3. Content cloud
+# 3. Content cloud
 - Technology information:
   - Newest version: 12
   - Build on .NET 5, with support .NET 6
@@ -48,7 +42,7 @@
     - Get content scraping & topic analysis
     - Use machine learning to provide content recommendations
 
-## 4. Commerce cloud
+# 4. Commerce cloud
 - Products:
   - [B2B](#41-b2b)
   - [B2C](#42-b2c)
@@ -60,7 +54,7 @@
     - Personalise [Search & Navigation](#content-cloud-search-navigation)
     - Use machine learning to provide recommendations in email
 
-### 4.1. B2B
+## 4.1. B2B
 - Manage all from one holistic view
 - Match the right digital experience by using AI
 - Providing data-driven recommendations
@@ -77,7 +71,7 @@
   - [Technology](#other-sections-technology):
     - Others: analytics, native mobile app
 
-### 4.2. B2C
+## 4.2. B2C
 - Align with customer needs
 - Launch and grow fast
 - Scale business
@@ -87,12 +81,12 @@
   - [Technology](#other-sections-technology):
     - Others: A/B testing
 
-### 4.3. Product Information Management (PIM)
+## 4.3. Product Information Management (PIM)
 - Manage, import, customize products
 
 ---
 ---
-#### Other sections:
+### Other sections:
 - **Capabilities**:
   - <a name="other-sections-shopping"></a>**Shopping**:
     - Approval workflows
