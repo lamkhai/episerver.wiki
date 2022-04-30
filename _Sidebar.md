@@ -1,0 +1,4 @@
+- [Fullstack & API](#1-fullstack--api)
+- [Data Platform](#2-data-platform)
+- [Content cloud](#3-content-cloud)
+- [Commerce cloud](#4-commerce-cloud)
