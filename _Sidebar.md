@@ -11,3 +11,5 @@
 **[Pre-installation set-up](https://github.com/lamkhai/episerver/wiki/Pre-installation-set-up)**
 
 **[Installation](https://github.com/lamkhai/episerver/wiki/Installation)**
+
+**[Troubleshooting](https://github.com/lamkhai/episerver/wiki/Troubleshooting)**
