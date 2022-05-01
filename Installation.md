@@ -4,7 +4,7 @@
    1. master is built for 4.8: https://github.com/episerver/Foundation/tree/master
    2. main is the latest: https://github.com/episerver/Foundation/tree/main
 2. LK:
-   1. installation: 
+   1. installation: https://github.com/lamkhai/episerver/tree/db2f918a1a8f65accd28c39210504e85a5abe395
 
 # Download
 
