@@ -85,7 +85,7 @@
 - Manage, import, customize products
 
 
-# Other sections:
+# Other sections
 - **Capabilities**:
   - <a name="other-sections-shopping"></a>**Shopping**:
     - Approval workflows
