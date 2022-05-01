@@ -29,15 +29,17 @@ Use 1 or 2:
 ![Run batch file](https://i.ibb.co/SBFfLzt/Run-Batch-File.png)
 
 4. The installation starts and you are asked to provide the following parameters:
+
 | Parameter | Description |
 |-----------|-------------|
 |Application name: | The name of the application. Note: The application name should contain only letters and numbers as it used as the prefix to create the website and database components.|
 |Public domain name for foundation:| Domain name for the application, for example, foundation.com.|
 |Public domain name for Commerce Manager: | Domain name for the Commerce Manager application, for example, commerce.foundation.com.|
 |License path:| If you have a license file, add the path to it. Otherwise you can add that later.|
-|SQL server name:| SQL server instance name. Add the same server name as the one you connected to in the [Pre-installation set-up](#pre-installation-set-up) steps for the SQL server. If using Azure SQL, provide the full dns name for your Azure SQL instance |
-|sqlcmd command: | SQL command to execute, by default ```-S . -E ```. This can generally be left as is. If using Azure SQL, pass username and password as ```-U <user> -P <password>```|<br>
-![Build parameters](https://i.ibb.co/WcKGLVh/Build-Parameters.png)
+|SQL server name:| SQL server instance name. Add the same server name as the one you connected to in the [Pre-installation set-up](https://github.com/lamkhai/episerver/wiki/Pre-installation-set-up) steps for the SQL server. If using Azure SQL, provide the full dns name for your Azure SQL instance |
+|sqlcmd command: | SQL command to execute, by default ```-S . -E ```. This can generally be left as is. If using Azure SQL, pass username and password as ```-U <user> -P <password>```|
+
+<br>![Build parameters](https://i.ibb.co/WcKGLVh/Build-Parameters.png)
 
 5. The build process executes a number of steps and logs both to the console and to the log files. The automatic build steps are:
 ```
