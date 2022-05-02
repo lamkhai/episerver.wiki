@@ -2,13 +2,13 @@
 
 **[DXP Logical Architecture](https://github.com/lamkhai/episerver/wiki/Episerver-DXP-Logical-Architecture)**
 
-**[Documentation Repository](https://github.com/episerver/Foundation-docs)**
+**[Documentation Repository](https://github.com/lamkhai/episerver/wiki/Documentation-Repository)**
 
 # Installation
 
-**[System requirements](https://github.com/lamkhai/episerver/wiki/System-requirements)**
+**[System Requirements](https://github.com/lamkhai/episerver/wiki/System-requirements)**
 
-**[Pre-installation set-up](https://github.com/lamkhai/episerver/wiki/Pre-installation-set-up)**
+**[Pre-installation Set-up](https://github.com/lamkhai/episerver/wiki/Pre-installation-set-up)**
 
 **[Installation](https://github.com/lamkhai/episerver/wiki/Installation)**
 
