@@ -2,7 +2,7 @@
 
 **[DXP Logical Architecture](https://github.com/lamkhai/episerver/wiki/Episerver-DXP-Logical-Architecture)**
 
-**[Documentation Repository](https://github.com/lamkhai/episerver/wiki/Documentation-Repository)**
+**[Documentation](https://github.com/lamkhai/episerver/wiki/Documentation)**
 
 # Installation
 
