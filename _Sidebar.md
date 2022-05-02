@@ -8,7 +8,7 @@
 
 **[System Requirements](https://github.com/lamkhai/episerver/wiki/System-requirements)**
 
-**[Pre-installation Set-up](https://github.com/lamkhai/episerver/wiki/Pre-installation-set-up)**
+**[Pre-installation Set-up](https://github.com/lamkhai/episerver/wiki/Pre-Installation-Setup)**
 
 **[Installation](https://github.com/lamkhai/episerver/wiki/Installation)**
 
